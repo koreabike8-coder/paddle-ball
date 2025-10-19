@@ -1,0 +1,131 @@
+ # Python 컴파일 관련
+ __pycache__/
+*.py[cod]
+
+# 배포관련
+    build/
+    dist/
+    *.egg-info/
+
+# 가상환경
+    venv/
+    .venv/
+    env/
+    .env/   
+
+# IDE 관련
+    .vscode/
+    .idea/  
+    *.iml   
+
+# OS 관련
+    .DS_Store
+    Thumbs.db           
+
+# 로그 파일
+    *.log   
+
+# 테스트 출력 파일
+    .tox/
+    .pytest_cache/  
+    htmlcov/
+
+# 기타
+    .mypy_cache/
+    .coverage
+    coverage.xml
+    *.sqlite3       
+    *.bak
+    *.swp
+    .envrc
+    .ropeproject/
+    .pytest_cache/
+    .hypothesis/
+    .coverage.*
+    pip-wheel-metadata/
+    __pypackages__/
+    .Python
+    celerybeat-schedule
+    instance/
+    .scrapy/
+    docs/_build/
+    .ipynb_checkpoints/
+    profile_default/
+    ipython_config.py
+    .spyderproject
+    .spyproject
+    .tox/
+    .nox/
+    .coverage
+    .eggs/
+    *.egg
+    *.egg-info/
+    dist/
+    build/
+    eggs/
+    parts/
+    bin/
+    var/
+    sdist/
+    develop-eggs/
+    wheels/
+    pip-log.txt
+    pip-delete-this-directory.txt
+    htmlcov/
+    .tox/
+    .nox/
+    .coverage
+    .hypothesis/
+    .pytest_cache/
+    cover/
+    nosetests.xml
+    coverage.xml
+    *.cover
+    *.py,cover
+    .mypy_cache/
+    .dmypy.json
+    dmypy.json
+    .ruff_cache/
+    .pyre/
+    .pytype/
+    .caches/
+    celerybeat-schedule
+    instance/
+    .scrapy/
+    docs/_build/
+    .ipynb_checkpoints/
+    profile_default/
+    ipython_config.py
+    .spyderproject
+    .spyproject
+    .ropeproject/
+    .dir-locals.el
+    *.log
+    *.pot
+    *.mo
+    *.orig
+    *.rej
+    *.swp
+    *~
+    .envrc
+    .pylint.d/
+    .mvn/
+    target/
+    .settings/
+    .classpath
+    .project
+    .factorypath
+    bin/
+    obj/
+    *.user
+    *.suo
+    *.pdb
+    *.cache
+    *.ilk
+    *.log
+    *.tlog
+    *.lastbuildstate
+    *.idb
+    
+
+
